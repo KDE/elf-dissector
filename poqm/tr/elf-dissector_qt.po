@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-10-08 19:05+0300\n"
+"PO-Revision-Date: 2026-12-07 17:34+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: 3rdparty/treemap/treemap.cpp:1342
 #, qt-format
@@ -490,7 +490,7 @@ msgstr "Yazılamazları gizle"
 #: ui/views/sizetreemapview.ui:148
 msgctxt "SizeTreeMapView|"
 msgid "Do not show content that is read-only/shared."
-msgstr "Saltokunur/paylaşılan içeriği gösterme."
+msgstr "Salt okunur/paylaşılan içeriği gösterme."
 
 #: ui/views/sizetreemapview.ui:161
 msgctxt "SizeTreeMapView|"
